@@ -1,6 +1,25 @@
-# EventBus
+# Стек технологій програмування — Ruby
 
-Запустіть `ruby main.rb` на Ruby 3.1+. Для перевірки виконайте `ruby test.rb`. Зовнішніх залежностей немає.
+## Інформація про студента
+
+- **Студент:** Харина Сергій
+- **Група:** КС31
+- **Навчальний рік:** 2026–2027
+- **Мова програмування:** Ruby
+
+## Робота №9 — Обробка подій у системі EventBus
+
+**Статус:** ✅ Виконано · [Усі роботи](https://github.com/TopazFX/ruby-homework#readme)
+
+## Як запустити програму
+
+```bash
+ruby main.rb
+```
+
+Потрібна версія Ruby 3.1 або новіша.
+
+Для перевірки виконайте `ruby test.rb`. Зовнішніх залежностей немає.
 
 `subscribe` повертає номер підписника для `unsubscribe`. Метод `publish` спочатку перевіряє фільтри, потім передає дані через middleware в порядку реєстрації. Кожен middleware викликає `forward.call(data)` або зупиняє подію. Підписники отримують дані в порядку підписки.
 
@@ -12,3 +31,49 @@
 | successful | Успішні виклики підписників | 4 |
 | errors | Винятки підписників | 1 |
 | rejected | Події, зупинені фільтром або middleware | 3 |
+
+## Структура репозиторію
+
+Файли гілки `hm9-event-bus`
+
+```text
+ruby-homework/
+  README.md
+  event_bus.rb
+  main.rb
+  test.rb
+```
+
+## Про репозиторій
+
+Кожна робота з дисципліни «Стек технологій програмування» має окрему гілку. Посилання в таблиці відкривають код і опис відповідної роботи.
+
+## Прогрес виконання
+
+| № | Назва роботи | Статус | Посилання |
+|---|---|---|---|
+| 1 | Рядки, методи та консольні ігри | ✅ Виконано | [hw1/Kharyna-Serhii](https://github.com/TopazFX/ruby-homework/tree/hw1/Kharyna-Serhii) |
+| 2 | Поділ пирога з родзинками на рівні частини | ✅ Виконано | [hm2](https://github.com/TopazFX/ruby-homework/tree/hm2) |
+| 3 | Судоку 4×4 | ✅ Виконано | [hm3](https://github.com/TopazFX/ruby-homework/tree/hm3) |
+| 4 | Морський бій | ✅ Виконано | [hm4](https://github.com/TopazFX/ruby-homework/tree/hm4) |
+| 5 | Облік витрат та імпорт із JSON | ✅ Виконано | [hm5](https://github.com/TopazFX/ruby-homework/tree/hm5) |
+| 6 | Аналіз успішності студентів за даними CSV | ✅ Виконано | [hm6-student-grades](https://github.com/TopazFX/ruby-homework/tree/hm6-student-grades) |
+| 7 | Обробка замовлень інтернет-магазину | ✅ Виконано | [hm7-order-processing](https://github.com/TopazFX/ruby-homework/tree/hm7-order-processing) |
+| 8 | Перевірка даних користувачів | ✅ Виконано | [hm8-user-validator](https://github.com/TopazFX/ruby-homework/tree/hm8-user-validator) |
+| 9 | Обробка подій у системі EventBus | ✅ Виконано | [hm9-event-bus](https://github.com/TopazFX/ruby-homework/tree/hm9-event-bus) |
+| КР | Облік товарів і розрахунок загальної вартості, варіант 3 | ✅ Виконано | [kr-variant3](https://github.com/TopazFX/ruby-homework/tree/kr-variant3) |
+
+**Позначення статусів**
+
+- ⬜ Не розпочато
+- 🚧 У процесі виконання
+- ✅ Виконано
+- 🔄 Потребує доопрацювання
+
+## Додаткова інформація
+
+Перевірити версію Ruby можна командою `ruby --version`. Для українського тексту використовуйте кодування UTF-8.
+
+---
+
+**Останнє оновлення:** 13.12.2026
