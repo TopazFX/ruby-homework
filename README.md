@@ -1,11 +1,20 @@
-# Морський бій (Ruby)
+# Стек технологій програмування — Ruby
+
+## Інформація про студента
+
+- **Студент:** Харина Сергій
+- **Група:** КС31
+- **Навчальний рік:** 2026–2027
+- **Мова програмування:** Ruby
+
+## Робота №4 — Морський бій
+
+**Статус:** ✅ Виконано · [Усі роботи](https://github.com/TopazFX/ruby-homework#readme)
 
 Консольна гра «Морський бій»: гравець проти комп'ютера на полі 10×10.
 Лабораторна/практична робота з Ruby (класи, модулі, обробка помилок).
 
-**Автор:** Харина Сергій Сергійович, група КС31, ХНУ імені В. Н. Каразіна
-
-## Можливості
+### Можливості
 
 - Поле 10×10 з відображенням кораблів, влучань, промахів і невідомих клітинок.
 - Автоматична розстановка флоту: 1 корабель на 4 клітинки, 2 на 3, 3 на 2, 4 на 1.
@@ -17,21 +26,19 @@
 - Меню: нова гра, правила, вихід.
 - Статистика перемог і поразок, яка зберігається у файл `stats.json`.
 
-## Вимоги
+### Вимоги
 
 - Ruby 3.0 або новіша (`ruby -v`). Зовнішні бібліотеки не потрібні.
 
-## Запуск
+## Як запустити програму
 
 ```bash
-git clone https://github.com/<ваш-акаунт>/<назва-репозиторію>.git
-cd <назва-репозиторію>
-ruby main.rb
+ruby battleship/main.rb
 ```
 
 > Windows (PowerShell): якщо кирилиця відображається некоректно, виконайте `chcp 65001` перед запуском.
 
-## Як грати
+### Як грати
 
 1. У меню оберіть `1` (нова гра).
 2. Вводьте координати пострілу: літера стовпця (A-J) і номер рядка (1-10), наприклад `B5`, `j10`, `a 1`.
@@ -59,25 +66,7 @@ ruby main.rb
   Ви стріляєте в B5: влучання!
 ```
 
-## Структура проєкту
-
-```
-.
-├── main.rb                    # точка входу
-├── README.md
-├── .gitignore
-└── lib/battleship/
-    ├── errors.rb              # власні класи помилок
-    ├── coordinate.rb          # розбір і форматування координат
-    ├── ship.rb                # клас Ship
-    ├── board.rb               # клас Board: поле, розстановка, постріли
-    ├── computer_ai.rb         # клас ComputerAI: логіка комп'ютера
-    ├── statistics.rb          # клас Statistics: облік перемог і поразок
-    ├── game.rb                # клас Game: ігровий процес
-    └── menu.rb                # клас Menu: головне меню
-```
-
-## Класи та модулі
+### Класи та модулі
 
 | Файл | Призначення |
 |------|-------------|
@@ -89,7 +78,7 @@ ruby main.rb
 | `Battleship::Statistics` | статистика, збереження у JSON |
 | `Battleship::Coordinate` | модуль перетворення `"B7"` ↔ `[6, 1]` |
 
-## Обробка помилок
+### Обробка помилок
 
 Власні класи помилок (`lib/battleship/errors.rb`):
 
@@ -102,7 +91,59 @@ ruby main.rb
 зрозуміле повідомлення і може ввести координати ще раз. Також оброблено закриття вводу
 (Ctrl+D) та переривання (Ctrl+C), а пошкоджений `stats.json` не ламає програму.
 
-## Статистика
+### Статистика
 
-Перемоги й поразки записуються у `stats.json` поруч із `main.rb`
-(файл додано до `.gitignore`, бо це локальні дані гравця).
+Перемоги й поразки записуються у `stats.json` поруч із `main.rb`.
+
+## Структура репозиторію
+
+Файли гілки `hm4`
+
+```text
+ruby-homework/
+  README.md
+  battleship/lib/battleship/board.rb
+  battleship/lib/battleship/computer_ai.rb
+  battleship/lib/battleship/coordinate.rb
+  battleship/lib/battleship/errors.rb
+  battleship/lib/battleship/game.rb
+  battleship/lib/battleship/menu.rb
+  battleship/lib/battleship/ship.rb
+  battleship/lib/battleship/statistics.rb
+  battleship/main.rb
+  gitignore
+```
+
+## Про репозиторій
+
+Кожна робота з дисципліни «Стек технологій програмування» має окрему гілку. Посилання в таблиці відкривають код і опис відповідної роботи.
+
+## Прогрес виконання
+
+| № | Назва роботи | Статус | Посилання |
+|---|---|---|---|
+| 1 | Рядки, методи та консольні ігри | ✅ Виконано | [hw1/Kharyna-Serhii](https://github.com/TopazFX/ruby-homework/tree/hw1/Kharyna-Serhii) |
+| 2 | Поділ пирога з родзинками на рівні частини | ✅ Виконано | [hm2](https://github.com/TopazFX/ruby-homework/tree/hm2) |
+| 3 | Судоку 4×4 | ✅ Виконано | [hm3](https://github.com/TopazFX/ruby-homework/tree/hm3) |
+| 4 | Морський бій | ✅ Виконано | [hm4](https://github.com/TopazFX/ruby-homework/tree/hm4) |
+| 5 | Облік витрат та імпорт із JSON | ✅ Виконано | [hm5](https://github.com/TopazFX/ruby-homework/tree/hm5) |
+| 6 | Аналіз успішності студентів за даними CSV | ✅ Виконано | [hm6-student-grades](https://github.com/TopazFX/ruby-homework/tree/hm6-student-grades) |
+| 7 | Обробка замовлень інтернет-магазину | ✅ Виконано | [hm7-order-processing](https://github.com/TopazFX/ruby-homework/tree/hm7-order-processing) |
+| 8 | Перевірка даних користувачів | ✅ Виконано | [hm8-user-validator](https://github.com/TopazFX/ruby-homework/tree/hm8-user-validator) |
+| 9 | Обробка подій у системі EventBus | ✅ Виконано | [hm9-event-bus](https://github.com/TopazFX/ruby-homework/tree/hm9-event-bus) |
+| КР | Облік товарів і розрахунок загальної вартості, варіант 3 | ✅ Виконано | [kr-variant3](https://github.com/TopazFX/ruby-homework/tree/kr-variant3) |
+
+**Позначення статусів**
+
+- ⬜ Не розпочато
+- 🚧 У процесі виконання
+- ✅ Виконано
+- 🔄 Потребує доопрацювання
+
+## Додаткова інформація
+
+Перевірити версію Ruby можна командою `ruby --version`. Для українського тексту використовуйте кодування UTF-8.
+
+---
+
+**Останнє оновлення:** 13.12.2026
